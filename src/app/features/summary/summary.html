@@ -1,0 +1,45 @@
+<div class="summary-screen" @fadeIn>
+  <app-glass-card>
+    <div class="summary-content">
+      <h2 class="title">{{ title }}</h2>
+      
+      <div class="details">
+        <div class="detail-item" *ngIf="dateStr">
+          <span class="icon">📅</span>
+          <span class="text">{{ dateStr | titlecase }}</span>
+        </div>
+        
+        <div class="detail-item" *ngIf="planName">
+          <span class="icon">🎯</span>
+          <span class="text">{{ planName }}</span>
+        </div>
+        
+        <div class="detail-item" *ngIf="customText">
+          <span class="icon">💬</span>
+          <span class="text">"{{ customText }}"</span>
+        </div>
+      </div>
+
+      <div class="message">
+        {{ message }}
+      </div>
+
+      <div class="actions" *ngIf="!isConfirmed">
+        <app-button 
+          [text]="confirmText" 
+          variant="primary" 
+          [isLoading]="isConfirming"
+          (clicked)="confirmAppointment()">
+        </app-button>
+      </div>
+
+      <div class="error-mark" *ngIf="hasError">
+        <span class="errormark">❌ Hubo un error al enviar tu respuesta. Por favor intenta de nuevo.</span>
+      </div>
+
+      <div class="success-mark" *ngIf="isConfirmed" @fadeIn>
+        <span class="checkmark">✅ Enviado con éxito</span>
+      </div>
+    </div>
+  </app-glass-card>
+</div>

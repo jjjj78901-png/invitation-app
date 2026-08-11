@@ -1,0 +1,35 @@
+.celebration-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 80vh;
+
+  .card-container {
+    width: 100%;
+    max-width: 500px;
+    z-index: 10;
+  }
+
+  .success-content {
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .title {
+    font-size: 2.2rem;
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+    font-weight: var(--font-weight-bold);
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 2.5rem;
+    line-height: 1.5;
+  }
+
+  .actions {
+    margin-top: 20px;
+  }
+}

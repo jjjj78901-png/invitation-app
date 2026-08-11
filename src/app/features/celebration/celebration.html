@@ -1,0 +1,18 @@
+<div class="celebration-screen">
+  <div class="card-container" @zoomShake>
+    <app-glass-card>
+      <div class="success-content">
+        <h1 class="title">{{ title }}</h1>
+        <p class="subtitle">{{ subtitle }}</p>
+        
+        <div class="actions" @fadeInDelayed>
+          <app-button 
+            text="Continuar" 
+            variant="primary" 
+            (clicked)="continueToPlanning()">
+          </app-button>
+        </div>
+      </div>
+    </app-glass-card>
+  </div>
+</div>

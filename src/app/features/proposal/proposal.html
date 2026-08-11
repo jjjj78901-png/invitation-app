@@ -1,0 +1,26 @@
+<div class="proposal-screen" @fadeInUp>
+  <h1 class="question">{{ question }}</h1>
+  
+  <div class="actions">
+    <!-- Yes button is fixed -->
+    <div class="btn-container-yes">
+      <app-button 
+        [text]="yesText" 
+        variant="primary" 
+        (clicked)="onYesClicked()">
+      </app-button>
+    </div>
+    
+    <!-- No button evades cursor -->
+    <div class="btn-container-no">
+      <app-evading-button 
+        [text]="noText" 
+        (evasionAttempt)="onNoEvaded($event)">
+      </app-evading-button>
+    </div>
+  </div>
+
+  <div class="funny-message" *ngIf="currentNoMessage">
+    {{ currentNoMessage }}
+  </div>
+</div>

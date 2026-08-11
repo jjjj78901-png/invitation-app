@@ -1,0 +1,9 @@
+<div class="glass-panel card" 
+     [class.selected]="selected" 
+     [class.hoverable]="hoverable"
+     (click)="onClick()">
+  <h3 class="card-title" *ngIf="title">{{ title }}</h3>
+  <div class="card-content">
+    <ng-content></ng-content>
+  </div>
+</div>

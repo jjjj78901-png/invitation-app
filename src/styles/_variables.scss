@@ -1,0 +1,27 @@
+// Colors
+$color-primary: #ff4757;
+$color-primary-hover: #ff6b81;
+$color-background-dark: rgba(10, 10, 15, 0.85);
+$color-text-main: #ffffff;
+$color-text-muted: rgba(255, 255, 255, 0.7);
+$color-glass-bg: rgba(255, 255, 255, 0.05);
+$color-glass-border: rgba(255, 255, 255, 0.1);
+
+// CSS Variables mapping for runtime changes if needed
+:root {
+  --color-primary: #{$color-primary};
+  --color-primary-hover: #{$color-primary-hover};
+  --color-background-dark: #{$color-background-dark};
+  --color-text-main: #{$color-text-main};
+  --color-text-muted: #{$color-text-muted};
+  
+  --font-family-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  --glass-bg: #{$color-glass-bg};
+  --glass-border: #{$color-glass-border};
+  --glass-blur: blur(12px);
+  --shadow-elegant: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.26, 1.55);
+}

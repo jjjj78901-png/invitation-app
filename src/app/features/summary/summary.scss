@@ -1,0 +1,74 @@
+.summary-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 80vh;
+
+  app-glass-card {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .summary-content {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 1.8rem;
+    color: var(--color-primary);
+    margin-bottom: 30px;
+  }
+
+  .details {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+    text-align: left;
+    background: rgba(0,0,0,0.2);
+    padding: 20px;
+    border-radius: 16px;
+
+    .detail-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+
+      .icon {
+        font-size: 1.5rem;
+      }
+    }
+  }
+
+  .message {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--color-text-muted);
+    margin-bottom: 30px;
+  }
+
+  .success-mark, .error-mark {
+    margin-top: 20px;
+    
+    .checkmark {
+      display: inline-block;
+      padding: 10px 20px;
+      background: rgba(46, 204, 113, 0.2);
+      color: #2ecc71;
+      border-radius: 50px;
+      font-weight: bold;
+    }
+
+    .errormark {
+      display: inline-block;
+      padding: 10px 20px;
+      background: rgba(231, 76, 60, 0.2);
+      color: #e74c3c;
+      border-radius: 50px;
+      font-weight: bold;
+    }
+  }
+}

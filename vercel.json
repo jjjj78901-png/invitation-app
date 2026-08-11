@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "public": true,
+  "name": "una-cita-contigo",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

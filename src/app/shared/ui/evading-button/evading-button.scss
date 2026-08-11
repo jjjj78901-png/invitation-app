@@ -1,0 +1,24 @@
+.btn-ghost {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  border-radius: 50px;
+  font-family: var(--font-family-sans);
+  font-size: 1.1rem;
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: transparent;
+  color: var(--color-text-muted);
+  outline: none;
+  overflow: hidden;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+
+  &.evading {
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    // Important: we don't want hover effects to interfere with the transform
+  }
+}

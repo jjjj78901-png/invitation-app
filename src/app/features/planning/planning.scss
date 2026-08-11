@@ -1,0 +1,74 @@
+.planning-screen {
+  width: 100%;
+  padding: 40px 0;
+  
+  .content-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    color: var(--color-text-main);
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: var(--font-weight-medium);
+  }
+
+  .datepicker-card {
+    display: flex;
+    justify-content: center;
+  }
+
+  .custom-datepicker {
+    width: 100%;
+    
+    // Some basic styling overrides for angular material inside dark theme
+    ::ng-deep {
+      .mdc-text-field--outlined {
+        --mdc-outlined-text-field-container-color: rgba(255,255,255,0.05);
+        --mdc-outlined-text-field-outline-color: rgba(255,255,255,0.2);
+        --mdc-outlined-text-field-focus-outline-color: var(--color-primary);
+        --mdc-outlined-text-field-input-text-color: #fff;
+        --mdc-outlined-text-field-label-text-color: rgba(255,255,255,0.7);
+      }
+      .mat-mdc-icon-button {
+        color: #fff;
+      }
+    }
+  }
+
+  .plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 16px;
+  }
+
+  .custom-plan-input {
+    margin-top: 20px;
+    
+    .elegant-textarea {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-family: inherit;
+      font-size: 1.1rem;
+      resize: none;
+      outline: none;
+      
+      &::placeholder {
+        color: rgba(255,255,255,0.3);
+      }
+    }
+  }
+
+  .actions {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+}

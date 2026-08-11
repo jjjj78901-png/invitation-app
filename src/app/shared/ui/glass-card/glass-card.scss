@@ -1,0 +1,34 @@
+.card {
+  padding: 24px;
+  transition: var(--transition-bounce);
+  
+  &.hoverable {
+    cursor: pointer;
+    
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.45);
+      background: rgba(255, 255, 255, 0.08);
+    }
+  }
+
+  &.selected {
+    border-color: var(--color-primary);
+    background: rgba(255, 71, 87, 0.1);
+    box-shadow: 0 0 20px rgba(255, 71, 87, 0.3);
+  }
+
+  .card-title {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-main);
+  }
+
+  .card-content {
+    font-size: 1rem;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+  }
+}

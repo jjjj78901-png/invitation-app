@@ -1,0 +1,50 @@
+<div class="planning-screen" @slideUp>
+  <div class="content-wrapper">
+    
+    <div class="step-section">
+      <h2 class="section-title">{{ datePrompt }}</h2>
+      <app-glass-card class="datepicker-card">
+        <mat-form-field appearance="outline" class="custom-datepicker">
+          <mat-label>Selecciona una fecha</mat-label>
+          <input matInput [matDatepicker]="picker" [(ngModel)]="selectedDate" readonly>
+          <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+          <mat-datepicker #picker></mat-datepicker>
+        </mat-form-field>
+      </app-glass-card>
+    </div>
+
+    <div class="step-section" *ngIf="selectedDate" @slideUp>
+      <h2 class="section-title">{{ planPrompt }}</h2>
+      
+      <div class="plans-grid">
+        <app-glass-card 
+          *ngFor="let plan of plans"
+          [title]="plan.icon + ' ' + plan.label"
+          [selected]="selectedPlanId === plan.id"
+          [hoverable]="true"
+          (cardClick)="selectPlan(plan.id)">
+        </app-glass-card>
+      </div>
+
+      <div class="custom-plan-input" *ngIf="selectedPlanId === 'other'" @slideUp>
+        <app-glass-card>
+          <textarea 
+            class="elegant-textarea" 
+            [(ngModel)]="customPlanText" 
+            placeholder="Escribe tu idea aquí..."
+            rows="3">
+          </textarea>
+        </app-glass-card>
+      </div>
+    </div>
+
+    <div class="actions" *ngIf="canContinue()" @slideUp>
+      <app-button 
+        text="Continuar" 
+        variant="primary" 
+        (clicked)="continueToSummary()">
+      </app-button>
+    </div>
+
+  </div>
+</div>

@@ -1,0 +1,15 @@
+<button 
+  [class]="'btn btn-' + variant" 
+  [disabled]="disabled || isLoading"
+  (click)="onClick()">
+  
+  <span class="btn-content" [class.invisible]="isLoading">
+    <span *ngIf="icon" class="btn-icon">{{ icon }}</span>
+    <span class="btn-text">{{ text }}</span>
+  </span>
+  
+  <span class="btn-loader" *ngIf="isLoading">
+    <!-- Simple CSS loader -->
+    <span class="spinner"></span>
+  </span>
+</button>
